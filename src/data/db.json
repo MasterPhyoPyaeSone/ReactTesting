@@ -1,0 +1,308 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "To Kill a Mockingbird",
+      "body": "Harper Lee's 'To Kill a Mockingbird' is a profound exploration of racial injustice and moral growth in the Deep South during the 1930s. The narrative follows young Scout Finch, whose father, Atticus Finch, is appointed to defend Tom Robinson, a Black man falsely accused of raping a white woman. Through Scout's innocent perspective, the novel delves into the complexities of human behavior, prejudice, and the loss of innocence. Lee masterfully portrays the societal tensions of the time, highlighting the courage required to stand against ingrained bigotry. The novel's enduring relevance lies in its compelling characters and its unflinching examination of conscience and justice.",
+      "author": "Harper Lee",
+      "category": [
+        "Fiction",
+        "Classic",
+        "Historical"
+      ],
+      "publication_date": "1960-07-11",
+      "edition": "First Edition",
+      "language": "English",
+      "page_count": 281,
+      "summary": "A young girl's coming-of-age story set against the backdrop of racial tensions in the American South.",
+      "image_url": "https://example.com/images/to_kill_a_mockingbird.jpg",
+      "review": [
+        {
+          "reviewer": "John Doe",
+          "text": "A timeless classic that delves deep into the human conscience."
+        },
+        {
+          "reviewer": "Jane Smith",
+          "text": "An essential read that challenges societal norms and prejudices."
+        }
+      ],
+      "rating": 4.8,
+      "awards": [
+        "Pulitzer Prize for Fiction"
+      ],
+      "target_audience": [
+        "Young Adult",
+        "Adult"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "1989",
+      "body": "George Orwell's '1984' presents a chilling dystopian vision of a totalitarian regime that exercises absolute control over every aspect of its citizens' lives. The story centers on Winston Smith, a low-ranking member of the ruling Party, who begins to question the oppressive system he lives under. Orwell's portrayal of a society stripped of freedom, truth, and individuality serves as a stark warning against the dangers of unchecked governmental power. The novel's concepts of 'Big Brother', 'doublethink', and 'thoughtcrime' have become synonymous with oppressive surveillance and propaganda. '1984' remains a powerful critique of authoritarianism and a testament to the resilience of the human spirit.",
+      "author": "George Orwell",
+      "category": [
+        "Dystopian",
+        "Science Fiction",
+        "Political Fiction"
+      ],
+      "publication_date": "1949-06-08",
+      "edition": "First Edition",
+      "language": "English",
+      "page_count": 328,
+      "summary": "A dystopian novel depicting a totalitarian society under constant surveillance.",
+      "image_url": "https://example.com/images/1984.jpg",
+      "review": [
+        {
+          "reviewer": "Alice Johnson",
+          "text": "A haunting portrayal of a future that feels eerily relevant today."
+        },
+        {
+          "reviewer": "Bob Lee",
+          "text": "Orwell's masterpiece is a must-read for understanding the perils of authoritarianism."
+        }
+      ],
+      "rating": 4.7,
+      "awards": [],
+      "target_audience": [
+        "Adult"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Pride and Prejudice",
+      "body": "Jane Austen's 'Pride and Prejudice' is a romantic novel that delves into themes of love, class, and societal expectations in 19th-century England. The story follows Elizabeth Bennet, a witty and independent young woman, as she navigates the complexities of manners, marriage, and morality. Her evolving relationship with the proud and enigmatic Mr. Darcy highlights the dangers of first impressions and the transformative power of love. Austen's sharp social commentary and memorable characters have cemented the novel's status as a beloved classic, offering readers both a delightful romance and a critique of the rigid class structures of her time.",
+      "author": "Jane Austen",
+      "category": [
+        "Romance",
+        "Classic",
+        "Literary Fiction"
+      ],
+      "publication_date": "1813-01-28",
+      "edition": "First Edition",
+      "language": "English",
+      "page_count": 279,
+      "summary": "A classic tale of love and misunderstandings set in the English countryside.A classic tale of love and misunderstandings set in the English countryside.A classic tale of set in the English countryside.",
+      "image_url": "https://example.com/images/pride_and_prejudice.jpg",
+      "review": [
+        {
+          "reviewer": "Emily Clark",
+          "text": "A delightful exploration of love and societal expectations."
+        },
+        {
+          "reviewer": "Michael Brown",
+          "text": "Austen's wit and insight make this novel an enduring favorite."
+        }
+      ],
+      "rating": 4.6,
+      "awards": [],
+      "target_audience": [
+        "Adult"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "The Great Gatsby",
+      "body": "F. Scott Fitzgerald's 'The Great Gatsby' captures the decadence and disillusionment of the Jazz Age through the eyes of narrator Nick Carraway. Set in the opulent world of 1920s Long Island, the novel tells the story of the enigmatic Jay Gatsby and his unrelenting pursuit of the elusive Daisy Buchanan. Fitzgerald's lyrical prose and sharp social commentary explore themes of ambition, love, and the American Dream. The novel's portrayal of wealth's emptiness and the hollowness of the upper class offers a poignant critique of a society obsessed with status and materialism.",
+      "author": "F. Scott Fitzgerald",
+      "category": [
+        "Classic",
+        "Literary Fiction",
+        "Historical"
+      ],
+      "publication_date": "1925-04-10",
+      "edition": "First Edition",
+      "language": "English",
+      "page_count": 180,
+      "summary": "A tragic story of love and ambition set during the Roaring Twenties.",
+      "image_url": "https://example.com/images/the_great_gatsby.jpg",
+      "review": [
+        {
+          "reviewer": "Sarah Wilson",
+          "text": "A haunting depiction of the American Dream's demise."
+        },
+        {
+          "reviewer": "David Martinez",
+          "text": "Fitzgerald's prose is both beautiful and devastating."
+        }
+      ],
+      "rating": 4.4,
+      "awards": [],
+      "target_audience": [
+        "Adult"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Moby-Dick",
+      "body": "Herman Melville's 'Moby-Dick' is an epic tale of obsession and revenge, chronicling Captain Ahab's relentless pursuit of the titular white whale. Narrated by Ishmael, the novel delves into themes of fate, free will, and the human condition. Melville's rich symbolism and philosophical musings elevate the narrative beyond a simple sea adventure, offering a profound exploration of man's struggle against nature and himself. Though initially met with mixed reviews, 'Moby-Dick' has since been recognized as a masterpiece of American literature, renowned for its complex characters and intricate narrative structure.",
+      "author": "Herman Melville",
+      "category": [
+        "Adventure",
+        "Classic",
+        "Literary Fiction"
+      ],
+      "publication_date": "1851-10-18",
+      "edition": "First Edition",
+      "language": "English",
+      "page_count": 635,
+      "summary": "An epic saga of obsession and the sea, following Captain Ahab's hunt for the white whale.",
+      "image_url": "https://example.com/images/moby_dick.jpg",
+      "review": [
+        {
+          "reviewer": "Thomas Nguyen",
+          "text": "A dense but rewarding read that delves deep into the human psyche."
+        },
+        {
+          "reviewer": "Laura Chen",
+          "text": "Melville's masterpiece is a profound meditation on obsession."
+        }
+      ],
+      "rating": 4.2,
+      "awards": [],
+      "target_audience": [
+        "Adult"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Pride and Prejudice",
+      "body": "Jane Austen's 'Pride and Prejudice' is a romantic novel that delves into themes of love, class, and societal expectations in 19th-century England. The story follows Elizabeth Bennet, a witty and independent young woman, as she navigates the complexities of manners, marriage, and morality. Her evolving relationship with the proud and enigmatic Mr. Darcy highlights the dangers of first impressions and the transformative power of love. Austen's sharp social commentary and memorable characters have cemented the novel's status as a beloved classic, offering readers both a delightful romance and a critique of the rigid class structures of her time.",
+      "author": "Jane Austen",
+      "category": [
+        "Romance",
+        "Classic",
+        "Literary Fiction"
+      ],
+      "publication_date": "1813-01-28",
+      "edition": "First Edition",
+      "language": "English",
+      "page_count": 279,
+      "summary": "A classic tale of love and misunderstandings set in the English countryside.",
+      "image_url": "https://example.com/images/pride_and_prejudice.jpg",
+      "review": [
+        {
+          "reviewer": "Emily Clark",
+          "text": "A delightful exploration of love and societal expectations."
+        },
+        {
+          "reviewer": "Michael Brown",
+          "text": "Austen's wit and insight make this novel an enduring favorite."
+        }
+      ],
+      "rating": 4.6,
+      "awards": [],
+      "target_audience": [
+        "Adult"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "The Great Gatsby",
+      "body": "F. Scott Fitzgerald's 'The Great Gatsby' captures the decadence and disillusionment of the Jazz Age through the eyes of narrator Nick Carraway. Set in the opulent world of 1920s Long Island, the novel tells the story of the enigmatic Jay Gatsby and his unrelenting pursuit of the elusive Daisy Buchanan. Fitzgerald's lyrical prose and sharp social commentary explore themes of ambition, love, and the American Dream. The novel's portrayal of wealth's emptiness and the hollowness of the upper class offers a poignant critique of a society obsessed with status and materialism.",
+      "author": "F. Scott Fitzgerald",
+      "category": [
+        "Classic",
+        "Literary Fiction",
+        "Historical"
+      ],
+      "publication_date": "1925-04-10",
+      "edition": "First Edition",
+      "language": "English",
+      "page_count": 180,
+      "summary": "A tragic story of love and ambition set during the Roaring Twenties.",
+      "image_url": "https://example.com/images/the_great_gatsby.jpg",
+      "review": [
+        {
+          "reviewer": "Sarah Wilson",
+          "text": "A haunting depiction of the American Dream's demise."
+        },
+        {
+          "reviewer": "David Martinez",
+          "text": "Fitzgerald's prose is both beautiful and devastating."
+        }
+      ],
+      "rating": 4.4,
+      "awards": [],
+      "target_audience": [
+        "Adult"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Moby-Dick",
+      "body": "Herman Melville's 'Moby-Dick' is an epic tale of obsession and revenge, chronicling Captain Ahab's relentless pursuit of the titular white whale. Narrated by Ishmael, the novel delves into themes of fate, free will, and the human condition. Melville's rich symbolism and philosophical musings elevate the narrative beyond a simple sea adventure, offering a profound exploration of man's struggle against nature and himself. Though initially met with mixed reviews, 'Moby-Dick' has since been recognized as a masterpiece of American literature, renowned for its complex characters and intricate narrative structure.",
+      "author": "Herman Melville",
+      "category": [
+        "Adventure",
+        "Classic",
+        "Literary Fiction"
+      ],
+      "publication_date": "1851-10-18",
+      "edition": "First Edition",
+      "language": "English",
+      "page_count": 635,
+      "summary": "An epic saga of obsession and the sea, following Captain Ahab's hunt for the white whale.",
+      "image_url": "https://example.com/images/moby_dick.jpg",
+      "review": [
+        {
+          "reviewer": "Thomas Nguyen",
+          "text": "A dense but rewarding read that delves deep into the human psyche."
+        },
+        {
+          "reviewer": "Laura Chen",
+          "text": "Melville's masterpiece is a profound meditation on obsession."
+        }
+      ],
+      "rating": 4.2,
+      "awards": [],
+      "target_audience": [
+        "Adult"
+      ]
+    },
+    {
+      "id": "84d8",
+      "title": "gg",
+      "author": "hh",
+      "body": "jj",
+      "summary": "bb",
+      "publication_date": "2025-06-27",
+      "rating": "4",
+      "category": [
+        "fg,ghgh,"
+      ],
+      "page_count": "674",
+      "edition": "1 edition",
+      "target_audience": [
+        "stu,des,mm"
+      ],
+      "awards": [
+        "rty"
+      ]
+    },
+    {
+      "id": "7733",
+      "title": "gg",
+      "author": "cdc",
+      "body": "ghghgh",
+      "summary": "hjjj",
+      "publication_date": "2025-06-06",
+      "rating": "3.6",
+      "category": [
+        "gg",
+        "cc",
+        "dd"
+      ],
+      "page_count": "5674",
+      "edition": "1 edition",
+      "target_audience": [
+        "stu",
+        "des",
+        "mm"
+      ],
+      "awards": [
+        "fg",
+        "hjn"
+      ]
+    }
+  ]
+}
