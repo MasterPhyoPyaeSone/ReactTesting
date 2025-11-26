@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading: Dune | Athenaeum (Bottom Pagination)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom styles for the reading experience */
+        body { font-family: 'Inter', sans-serif; background-color: #f7f3ed; } /* Off-White Paper Tone */
+        .reading-text { 
+            font-family: 'Playfair Display', serif; 
+            line-height: 1.8; 
+            text-align: justify;
+            hyphens: auto; 
+        }
+        .page-shadow {
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <div class="fixed top-0 left-0 right-0 bg-stone-900 bg-opacity-95 text-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center py-3 px-4 sm:px-6 lg:px-8">
+            <a href="#" class="flex items-center gap-3 text-sm sm:text-lg font-semibold hover:text-amber-500 transition">
+                &larr; <span class="hidden sm:inline">Exit Reader</span>
+            </a>
+            <div class="text-sm font-medium">
+                Dune - Chapter 1
+            </div>
+            <button class="text-stone-300 hover:text-amber-500 transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c..."></path></svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="pt-[4.5rem] pb-8 relative flex justify-center min-h-screen"> 
+        
+        <div class="w-full max-w-3xl bg-white page-shadow rounded-lg p-8 md:p-12 mt-8 mb-20">
+            
+            <p class="reading-text text-xl text-stone-800">
+                <span class="text-3xl font-bold brand-font block mb-8 text-center">Chapter One</span>
+                *The next section begins with a quotation:*<br>
+                <span class="text-xl italic text-stone-700 block my-6 border-l-4 border-amber-600 pl-4">“A beginning is the time for taking the most delicate care that the balances are correct.”</span><br>
+                The suspense built through the opening lines drew Paul Atreides forward, his awareness expanding in the humid morning of Caladan. The familiar scent of ocean water and the deep, rich soil was a balm against the anxiety that coiled tightly in his young frame. He knew the testing was coming. He knew the purpose of the gom jabbar. Every lesson he had ever learned, every whisper of the Bene Gesserit, now coalesced into this single, inescapable moment. He was the product of generations of meticulous planning, yet he faced an unknown. The old ducal Keep was a place of shadows and ancestral echoes, but the shadows were about to be stripped away by the harsh, unyielding light of Arrakis. His father, the Duke Leto, stood tall in the great hall, a figure of strength, masking a profound weariness Paul was beginning to understand. The burdens of House Atreides were immense, and their move to the desert planet was not merely a change of assignment, but an open invitation to tragedy.
+            </p>
+            
+            <p class="reading-text text-xl text-stone-800 mt-8">
+                His mother, Lady Jessica, was perhaps the greatest enigma of all. A woman of contradictions: concubine and advisor, Bene Gesserit initiate and mother. Her silence often contained more weight than her words, a trait Paul both admired and feared. As he watched the sunlight fracture through the lancet windows, illuminating dust motes dancing in the air, he prepared himself. This wasn't merely a test of pain; it was a test of humanity itself—to prove that he was capable of ruling, capable of surviving the coming ordeal. The air thickened with unspoken promises and ancient warnings. He remembered the words whispered by his tutor, Thufir Hawat, about the necessity of alertness, the poisoner's art, and the intricate, unforgiving politics of the Imperium. The passage of time became fluid, stretching and contracting in anticipation of the Reverend Mother Mohiam's arrival.
+            </p>
+            
+            <div class="my-12 text-center text-amber-600 font-bold tracking-widest text-lg">***</div> 
+
+            <p class="reading-text text-xl text-stone-800">
+                She was the final piece in this terrifying puzzle, the one who held the instrument of judgment. Paul knew he could not fail. Not for his father, not for his mother, and certainly not for himself. The spice must flow, but before that, the blood of House Atreides must prove its resilience. The future of the universe, whether it knew it or not, rested on the ability of one young man to withstand a single, excruciating needle. This was the moment where the legend began, not with a bang, but with the quiet, chilling hum of the pain box.
+            </p>
+
+            <div class="mt-16 pt-6 border-t border-stone-200 flex justify-between items-center">
+                
+                <button disabled class="flex items-center gap-2 px-4 py-2 text-stone-400 bg-stone-100 rounded-lg cursor-not-allowed">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    Previous Page
+                </button>
+
+                <span class="text-stone-600 text-lg font-semibold">
+                    Page 1 / 345
+                </span>
+
+                <button class="flex items-center gap-2 px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold rounded-lg transition">
+                    Next Page
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+            </div>
+            </div>
+    </div>
+
+    <div class="fixed bottom-0 left-0 right-0 bg-stone-900 bg-opacity-95 text-stone-300 text-sm z-50 py-1.5 px-4 text-center">
+        <div class="max-w-7xl mx-auto flex justify-between">
+            <span>Chapter 1</span>
+            <span>Reading Progress: 3.5%</span>
+        </div>
+    </div>
+
+</body>
+</html>

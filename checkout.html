@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Athenaeum</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7f3ed; } 
+        h1, h2, h3, .brand-font { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <nav class="bg-white border-b border-stone-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                    <div class="w-8 h-8 bg-amber-600 rounded-tr-lg rounded-bl-lg flex items-center justify-center text-white font-bold">A</div>
+                    <span class="brand-font text-2xl font-bold tracking-tight text-stone-900">Athenaeum</span>
+                </div>
+                <a href="#" class="text-stone-500 hover:text-amber-600 font-medium transition text-sm">Cancel Order</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <h1 class="brand-font text-4xl font-bold mb-10 text-stone-900">Checkout</h1>
+
+        <div class="flex flex-col lg:flex-row gap-12">
+            
+            <div class="lg:w-7/12 space-y-12">
+
+                <div class="bg-white p-6 rounded-2xl shadow-lg border border-stone-100">
+                    <h2 class="text-2xl font-semibold mb-6 text-amber-600">1. Order Type</h2>
+                    <div class="flex space-x-4">
+                        <label class="flex items-center space-x-3 bg-stone-50 p-4 rounded-lg border border-amber-600 cursor-pointer w-1/2">
+                            <input type="radio" name="order_type" value="borrow" checked class="form-radio text-amber-600 focus:ring-amber-500">
+                            <span class="font-medium text-stone-800">Physical Reservation</span>
+                        </label>
+                        <label class="flex items-center space-x-3 bg-stone-50 p-4 rounded-lg border border-stone-200 hover:border-amber-600 cursor-pointer w-1/2">
+                            <input type="radio" name="order_type" value="buy" class="form-radio text-amber-600 focus:ring-amber-500">
+                            <span class="font-medium text-stone-800">E-Book Purchase</span>
+                        </label>
+                    </div>
+                    <p class="text-sm text-stone-500 mt-4">Selected: **Physical Copy** for pickup at Main Branch.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-lg border border-stone-100">
+                    <h2 class="text-2xl font-semibold mb-6 text-amber-600">2. Pickup Location</h2>
+                    <p class="text-stone-700 mb-4">You must pick up physical books within 48 hours of reservation.</p>
+                    
+                    <div class="space-y-4">
+                        <label for="branch" class="block font-medium text-stone-700">Select Branch</label>
+                        <select id="branch" class="w-full border border-stone-300 p-3 rounded-lg focus:ring-amber-500 focus:border-amber-500 transition">
+                            <option>Main Branch (123 Market St.)</option>
+                            <option>North Branch (456 River Ave.)</option>
+                            <option disabled>South Branch (Temporarily Closed)</option>
+                        </select>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-stone-100" style="display: none;"> 
+                        <h3 class="text-xl font-semibold mb-4">Digital Delivery</h3>
+                        <p class="text-sm text-stone-500">Your E-book will be accessible immediately in your **My Bookshelf** section.</p>
+                    </div>
+                </div>
+
+                <div id="payment-section" class="bg-white p-6 rounded-2xl shadow-lg border border-stone-100">
+                    <h2 class="text-2xl font-semibold mb-6 text-amber-600">3. Payment (Required for Purchase)</h2>
+                    
+                    <div class="space-y-4">
+                        <label class="flex items-center space-x-3 bg-stone-50 p-3 rounded-lg border border-amber-600 cursor-pointer">
+                            <input type="radio" name="payment_method" checked class="form-radio text-amber-600 focus:ring-amber-500">
+                            <span class="font-medium">Credit/Debit Card (Visa ending in 4242)</span>
+                        </label>
+                        <label class="flex items-center space-x-3 bg-stone-50 p-3 rounded-lg border border-stone-200 hover:border-amber-600 cursor-pointer">
+                            <input type="radio" name="payment_method" class="form-radio text-amber-600 focus:ring-amber-500">
+                            <span class="font-medium">New Card / PayPal</span>
+                        </label>
+                    </div>
+                    
+                    <button class="mt-6 w-full py-3 border border-amber-600 text-amber-600 font-semibold rounded-lg hover:bg-amber-50 transition">
+                        Add Coupon Code
+                    </button>
+                </div>
+            </div>
+
+            <div class="lg:w-5/12">
+                <div class="bg-white p-8 rounded-2xl shadow-xl border border-stone-100 sticky top-24">
+                    <h2 class="text-2xl font-semibold mb-6 text-stone-900 border-b pb-4">Order Summary</h2>
+
+                    <div class="space-y-4 text-sm mb-6">
+                        <div class="flex justify-between items-center pb-2 border-b border-stone-100">
+                            <div class="flex items-center gap-3">
+                                <span class="text-3xl">🚀</span>
+                                <div>
+                                    <p class="font-semibold text-stone-800">Dune (Physical Reservation)</p>
+                                    <p class="text-xs text-stone-500">ISBN: 978-0441172719</p>
+                                </div>
+                            </div>
+                            <span class="font-semibold text-emerald-600">FREE</span>
+                        </div>
+                         <div class="flex justify-between items-center pb-2 border-b border-stone-100">
+                            <div class="flex items-center gap-3">
+                                <span class="text-3xl">🖼️</span>
+                                <div>
+                                    <p class="font-semibold text-stone-800">Art History of Venice</p>
+                                    <p class="text-xs text-stone-500">E-Book Purchase</p>
+                                </div>
+                            </div>
+                            <span class="font-semibold">$19.99</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3 pt-4 border-t border-stone-200">
+                        <div class="flex justify-between text-base">
+                            <span>Item Subtotal:</span>
+                            <span>$19.99</span>
+                        </div>
+                        <div class="flex justify-between text-base text-red-600">
+                            <span>Outstanding Fines:</span>
+                            <span>$5.00</span>
+                        </div>
+                        <div class="flex justify-between text-base text-emerald-600">
+                            <span>Discount (Welcome):</span>
+                            <span>-$2.00</span>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between text-2xl font-bold mt-6 pt-4 border-t border-stone-300">
+                        <span>Total Due:</span>
+                        <span class="text-stone-900">$22.99</span>
+                    </div>
+
+                    <button class="w-full mt-8 py-4 bg-amber-600 hover:bg-amber-700 text-white font-bold text-lg rounded-xl transition shadow-lg shadow-amber-600/40">
+                        Complete Order ($22.99)
+                    </button>
+                    
+                    <p class="text-xs text-center text-stone-500 mt-4">
+                        By clicking "Complete Order," you agree to the Library's <span class="underline">Terms of Service</span>.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-stone-900 text-stone-300 py-6 mt-auto">
+        <div class="text-center text-sm text-stone-500">
+            &copy; 2023 Athenaeum Library System.
+        </div>
+    </footer>
+
+</body>
+</html>

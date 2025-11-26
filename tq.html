@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation | Athenaeum</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7f3ed; } 
+        h1, h2, h3, .brand-font { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 flex flex-col min-h-screen">
+
+    <nav class="bg-white border-b border-stone-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                    <div class="w-8 h-8 bg-amber-600 rounded-tr-lg rounded-bl-lg flex items-center justify-center text-white font-bold">A</div>
+                    <span class="brand-font text-2xl font-bold tracking-tight text-stone-900">Athenaeum</span>
+                </div>
+                <a href="#" class="text-stone-500 hover:text-amber-600 font-medium transition text-sm">Log Out</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex items-center justify-center py-16 px-4">
+        <div class="w-full max-w-3xl bg-white p-8 md:p-12 rounded-2xl shadow-2xl border border-stone-100 text-center">
+
+            <div class="mb-8">
+                <svg class="w-20 h-20 mx-auto text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <h1 class="brand-font text-4xl font-bold mt-4 text-stone-900">Thank You!</h1>
+                <p class="text-xl text-stone-600 mt-2">Your **Order #ATH-9012** is Confirmed.</p>
+            </div>
+            
+            <hr class="border-stone-100 mb-8"/>
+
+            <div class="space-y-6">
+                
+                <div id="reservation-message" class="bg-amber-50 border-l-4 border-amber-600 text-amber-900 p-4 rounded-lg text-left">
+                    <h3 class="font-bold text-lg">Book Reserved Successfully</h3>
+                    <p class="mt-1 text-sm">
+                        Your copy of **Dune** is now held at the **Main Branch**. Please pick it up within **48 hours (by Nov 28)**.
+                    </p>
+                    <p class="mt-2 text-sm font-semibold">
+                        Show this confirmation email (sent to your inbox) at the front desk.
+                    </p>
+                </div>
+                
+                <div id="purchase-message" class="bg-emerald-50 border-l-4 border-emerald-600 text-emerald-900 p-4 rounded-lg text-left" style="display: none;">
+                    <h3 class="font-bold text-lg">Purchase Complete</h3>
+                    <p class="mt-1 text-sm">
+                        Your payment of **$22.99** was successful. The e-book is now available in your personal library.
+                    </p>
+                    <p class="mt-2 text-sm font-semibold">
+                        You can begin reading immediately!
+                    </p>
+                </div>
+
+                <div class="text-left pt-4 border-t border-stone-100">
+                    <h3 class="text-xl font-semibold mb-3">Order Details</h3>
+                    <div class="flex justify-between text-stone-700">
+                        <span>Items Reserved/Purchased:</span>
+                        <span>2</span>
+                    </div>
+                    <div class="flex justify-between text-stone-700">
+                        <span>Total Paid (Including Fines):</span>
+                        <span class="font-semibold text-stone-900">$22.99</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+                
+                <a href="#" class="px-8 py-3 bg-amber-600 hover:bg-amber-700 text-white font-bold text-lg rounded-xl transition shadow-lg shadow-amber-600/40 w-full sm:w-auto">
+                    Go to My Bookshelf
+                </a>
+
+                <a href="#" class="px-8 py-3 border border-stone-300 text-stone-700 hover:bg-stone-100 font-semibold rounded-xl transition w-full sm:w-auto">
+                    Continue Exploring
+                </a>
+            </div>
+            
+            <p class="mt-8 text-sm text-stone-500">
+                You will receive a copy of this confirmation at **user@example.com**.
+            </p>
+        </div>
+    </main>
+
+    <footer class="bg-stone-900 text-stone-300 py-6 mt-auto">
+        <div class="text-center text-sm text-stone-500">
+            &copy; 2023 Athenaeum Library System.
+        </div>
+    </footer>
+    
+    </body>
+</html>
